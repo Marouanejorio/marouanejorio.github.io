@@ -20,9 +20,9 @@ const translations = {
     "strip2": "ANALYSE DE DONNÉES",
     "strip3": "SYSTÈMES EMBARQUÉS",
     "projectsEyebrow": "04 / PROJETS",
-    "projectsAside": "Projets réalisés dans le cadre de ma formation.",
+    "projectsAside": "Projets académiques et associatifs.",
     "projectsTitle": "Mes projets",
-    "filterAll": "Tous <span>02</span>",
+    "filterAll": "Tous <span>03</span>",
     "filterVision": "Image & IA",
     "filterSystems": "Systèmes",
     "acquisitionLabel": "ACQUISITION EMBARQUÉE",
@@ -43,7 +43,7 @@ const translations = {
     "signsTitle": "Reconnaissance de langue des signes",
     "signsIntro": "Projet en cours : reconnaissance de gestes à partir de séquences de points clés extraites de vidéos, avec Python et PyTorch.",
     "sequences": "Séquences vidéo",
-    "projectNote": "Les illustrations des projets sont schématiques.",
+    "projectNote": "Les illustrations techniques sont schématiques. La figure ESN reprend les résultats du projet.",
     "approachEyebrow": "01 / DOMAINES D’INTÉRÊT",
     "approachTitle": "Mes domaines<br>d’intérêt",
     "approachLead": "Je m’intéresse au traitement d’image, à l’analyse de données et aux systèmes embarqués.",
@@ -169,7 +169,7 @@ const translations = {
     "skillCard5Title": "Traitement du signal",
     "skillCard5Body": "Acquisition de mesures d’accélération et analyse fréquentielle par FFT.",
     "skillCard6Title": "Analyse & classification",
-    "skillCard6Body": "Extraction de caractéristiques, ACP, K-means et évaluation de classifieurs.",
+    "skillCard6Body": "Segmentation des participants par K-means, visualisation par ACP et comparaison de modèles prédictifs.",
     "skillCard7Title": "Microcontrôleurs",
     "skillCard7Body": "Développement d’un driver ADXL355 et acquisition de mesures sur ESP32 en I²C.",
     "skillCard8Title": "Conception sur FPGA",
@@ -178,7 +178,20 @@ const translations = {
     "skillCard9Body": "Enregistrement local, diffusion des mesures et évolution d’une plateforme embarquée.",
     "skillsCurrent": "En cours",
     "skillsCourseSource": "Enseignements TSI",
-    "skillsCommon": "Également utilisés"
+    "skillsCommon": "Également utilisés",
+    "filterData": "Données",
+    "associationProject": "PROJET ASSOCIATIF · 2026",
+    "esnTitle": "Analyse des événements d’ESN Bordeaux",
+    "esnIntro": "Analyse de 542 événements payants pour comprendre la participation, la fidélisation et les profils des étudiants. Préparation des données en Python, comparaison de modèles prédictifs et restitution dans un tableau de bord D3.js.",
+    "esnPeriod": "DONNÉES · SEPT. 2022 – NOV. 2026",
+    "esnEvents": "ÉVÉNEMENTS PAYANTS",
+    "esnTickets": "BILLETS",
+    "esnPeople": "PARTICIPANTS DIFFÉRENTS",
+    "esnChartTitle": "AUC · TEST TEMPOREL",
+    "esnLogistic": "Régression logistique",
+    "esnBoosting": "Gradient boosting",
+    "esnBaseline": "Référence simple",
+    "esnChartNote": "TEST : 165 ÉVÉNEMENTS · SOURCE : BILAN DU PROJET"
   },
   "en": {
     "skip": "Skip to content",
@@ -199,9 +212,9 @@ const translations = {
     "strip2": "DATA ANALYSIS",
     "strip3": "EMBEDDED SYSTEMS",
     "projectsEyebrow": "04 / PROJECTS",
-    "projectsAside": "Projects completed as part of my studies.",
+    "projectsAside": "Academic and association projects.",
     "projectsTitle": "My projects",
-    "filterAll": "All <span>02</span>",
+    "filterAll": "All <span>03</span>",
     "filterVision": "Image & AI",
     "filterSystems": "Systems",
     "acquisitionLabel": "EMBEDDED DATA ACQUISITION",
@@ -222,7 +235,7 @@ const translations = {
     "signsTitle": "Sign language recognition",
     "signsIntro": "Ongoing project: recognising gestures from sequences of keypoints extracted from videos, using Python and PyTorch.",
     "sequences": "Video sequences",
-    "projectNote": "The project illustrations are schematic.",
+    "projectNote": "The technical illustrations are schematic. The ESN figure presents the project results.",
     "approachEyebrow": "01 / AREAS OF INTEREST",
     "approachTitle": "Areas of<br>interest",
     "approachLead": "I am interested in image processing, data analysis and embedded systems.",
@@ -348,7 +361,7 @@ const translations = {
     "skillCard5Title": "Signal processing",
     "skillCard5Body": "Acceleration measurement acquisition and frequency analysis using FFT.",
     "skillCard6Title": "Analysis & classification",
-    "skillCard6Body": "Feature extraction, PCA, K-means and classifier evaluation.",
+    "skillCard6Body": "Participant segmentation with K-means, PCA visualisation and predictive model comparison.",
     "skillCard7Title": "Microcontrollers",
     "skillCard7Body": "ADXL355 driver development and measurement acquisition on ESP32 over I²C.",
     "skillCard8Title": "FPGA design",
@@ -357,7 +370,20 @@ const translations = {
     "skillCard9Body": "Local recording, measurement distribution and embedded platform updates.",
     "skillsCurrent": "In progress",
     "skillsCourseSource": "Signal & image coursework",
-    "skillsCommon": "Also used"
+    "skillsCommon": "Also used",
+    "filterData": "Data",
+    "associationProject": "ASSOCIATION PROJECT · 2026",
+    "esnTitle": "ESN Bordeaux event analysis",
+    "esnIntro": "Analysis of 542 paid events to study participation, retention and student profiles. Data preparation in Python, predictive model comparison and reporting through an interactive D3.js dashboard.",
+    "esnPeriod": "DATA · SEP. 2022 – NOV. 2026",
+    "esnEvents": "PAID EVENTS",
+    "esnTickets": "TICKETS",
+    "esnPeople": "UNIQUE PARTICIPANTS",
+    "esnChartTitle": "AUC · TEMPORAL TEST",
+    "esnLogistic": "Logistic regression",
+    "esnBoosting": "Gradient boosting",
+    "esnBaseline": "Simple baseline",
+    "esnChartNote": "TEST: 165 EVENTS · SOURCE: PROJECT REPORT"
   }
 };
 const cases = {
@@ -726,6 +752,160 @@ const cases = {
       ],
       "limit": "The driver is available in my GitHub repository."
     }
+  },
+  "esn": {
+    "fr": {
+      "kicker": "ESN BORDEAUX · PROJET ASSOCIATIF · 2026",
+      "title": "Analyse des événements d’ESN Bordeaux",
+      "subtitle": "Analyse de l’historique des paiements HelloAsso, de septembre 2022 à novembre 2026, pour aider l’association à préparer ses événements.",
+      "stats": [
+        [
+          "542",
+          "Événements payants"
+        ],
+        [
+          "18 760",
+          "Billets analysés"
+        ],
+        [
+          "7 317",
+          "Participants différents"
+        ]
+      ],
+      "sections": [
+        [
+          "Objectif",
+          "Je voulais exploiter l’historique des événements d’ESN Bordeaux pour mieux comprendre ce qui rassemble les étudiants, leur fidélisation et les différences de participation selon le calendrier et le thème."
+        ],
+        [
+          "Préparation des données",
+          [
+            "Suppression des informations directement identifiantes et remplacement des e-mails par des identifiants hachés avant l’analyse. Restitution uniquement sous forme agrégée.",
+            "Reconstruction des événements à partir des campagnes et des périodes de vente ; estimation des dates et classement des thèmes à partir des noms de billetterie.",
+            "Exclusion des billets remboursés et séparation des adhésions et des campagnes internes."
+          ]
+        ],
+        [
+          "Analyse et modèles",
+          [
+            "Analyse des médianes de participation par thème, période, jour et semestre ; étude de la fidélisation et de l’ESNcard.",
+            "Segmentation de 2 114 participants réguliers par K-means, avec standardisation, choix du nombre de groupes par silhouette et visualisation par ACP.",
+            "Trois profils identifiés, avec une silhouette de 0,27 et un indice de Rand ajusté moyen de 0,93 sur dix sous-échantillons.",
+            "Comparaison d’une régression logistique, d’un gradient boosting et d’une référence simple. Apprentissage avant septembre 2025 et test sur les 165 événements suivants ; références calculées sur l’apprentissage uniquement."
+          ]
+        ],
+        [
+          "Tableau de bord",
+          "Restitution dans un tableau de bord D3.js en huit vues : vue d’ensemble, semestres, prix et ventes, fidélisation, profils, prédiction, tableau des événements et méthode. Les filtres et les tableaux permettent d’explorer les résultats."
+        ],
+        [
+          "Ce que j’en retiens",
+          "54 % des participants ne viennent qu’à un seul événement payant. La régression logistique fait mieux que le gradient boosting sur le test temporel, mais le succès d’un événement reste difficile à anticiper avec les seules données de billetterie."
+        ]
+      ],
+      "comparison": {
+        "title": "Résultats sur le test temporel",
+        "headers": [
+          "Modèle",
+          "AUC",
+          "Exactitude équilibrée"
+        ],
+        "rows": [
+          [
+            "Régression logistique",
+            "0,68",
+            "62 %"
+          ],
+          [
+            "Gradient boosting",
+            "0,63",
+            "55 %"
+          ],
+          [
+            "Référence simple",
+            "0,59",
+            "57 %"
+          ]
+        ]
+      },
+      "limit": "Les événements gratuits ne sont pas couverts. Certaines dates sont estimées à partir des ventes, et le lieu n’est connu que pour 18 % des événements. Un billet vendu ne prouve pas une présence. Les corrélations observées ne permettent pas de conclure à des effets de cause."
+    },
+    "en": {
+      "kicker": "ESN BORDEAUX · ASSOCIATION PROJECT · 2026",
+      "title": "ESN Bordeaux event analysis",
+      "subtitle": "Analysis of HelloAsso payment records from September 2022 to November 2026 to help the association plan its events.",
+      "stats": [
+        [
+          "542",
+          "Paid events"
+        ],
+        [
+          "18,760",
+          "Tickets analysed"
+        ],
+        [
+          "7,317",
+          "Unique participants"
+        ]
+      ],
+      "sections": [
+        [
+          "Objective",
+          "I wanted to use ESN Bordeaux’s event history to understand student participation, retention and differences between themes and periods of the academic year."
+        ],
+        [
+          "Data preparation",
+          [
+            "Removal of directly identifying information and replacement of email addresses with hashed identifiers before analysis. Reporting only aggregated results.",
+            "Event reconstruction from campaigns and sales periods; date estimation and theme classification using ticketing campaign names.",
+            "Exclusion of refunded tickets and separation of memberships and internal campaigns."
+          ]
+        ],
+        [
+          "Analysis and models",
+          [
+            "Median participation by theme, period, day and semester, alongside retention and ESNcard analysis.",
+            "K-means segmentation of 2,114 regular participants, with standardisation, silhouette-based selection of the number of clusters and PCA visualisation.",
+            "Three participant profiles, with a silhouette score of 0.27 and a mean adjusted Rand index of 0.93 across ten subsamples.",
+            "Comparison of logistic regression, gradient boosting and a simple baseline. Training before September 2025 and testing on the following 165 events, with reference statistics calculated from training data only."
+          ]
+        ],
+        [
+          "Dashboard",
+          "Results presented in an eight-view D3.js dashboard: overview, semesters, pricing and sales, retention, profiles, prediction, event table and methodology. Filters and tables support exploration of the results."
+        ],
+        [
+          "Findings",
+          "54% of participants attend only one paid event. Logistic regression outperforms gradient boosting on the temporal test, but ticketing data alone remains insufficient to reliably anticipate event success."
+        ]
+      ],
+      "comparison": {
+        "title": "Temporal test results",
+        "headers": [
+          "Model",
+          "AUC",
+          "Balanced accuracy"
+        ],
+        "rows": [
+          [
+            "Logistic regression",
+            "0.68",
+            "62%"
+          ],
+          [
+            "Gradient boosting",
+            "0.63",
+            "55%"
+          ],
+          [
+            "Simple baseline",
+            "0.59",
+            "57%"
+          ]
+        ]
+      },
+      "limit": "Free events are not covered. Some event dates are estimated from sales, and venues are known for only 18% of events. A ticket purchase does not confirm attendance. The observed correlations do not establish causation."
+    }
   }
 };
 
@@ -788,7 +968,7 @@ document.querySelectorAll('.mobile-nav a').forEach(a=>a.addEventListener('click'
 function updateFilterStatus(){const n=[...document.querySelectorAll('.project-card')].filter(el=>!el.hidden).length;document.getElementById('filter-status').textContent=language==='fr'?(n===1?'1 projet affiché':`${n} projets affichés`):(n===1?'1 project shown':`${n} projects shown`);}
 document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(b=>{const selected=b===button;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected));});document.querySelectorAll('.project-card').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.category!==button.dataset.filter;});updateFilterStatus();}));
 function element(tag,text,className){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(className)el.className=className;return el;}
-function renderProject(key){const p=cases[key][language];document.getElementById('dialog-kicker').textContent=p.kicker;const body=document.getElementById('dialog-body');body.replaceChildren();const title=element('h2',p.title);title.id='dialog-title';body.append(title,element('p',p.subtitle,'dialog-subtitle'));const stats=element('div',undefined,'dialog-highlight');p.stats.forEach(([value,label])=>{const item=element('div');item.append(element('strong',value),element('span',label));stats.append(item);});body.append(stats);p.sections.forEach(([heading,content])=>{const section=element('section',undefined,'dialog-section');section.append(element('h3',heading));if(Array.isArray(content)){const list=element('ul');content.forEach(t=>list.append(element('li',t)));section.append(list);}else section.append(element('p',content));body.append(section);});body.append(element('p',p.limit,'dialog-limit'));}
+function renderProject(key){const p=cases[key][language];document.getElementById('dialog-kicker').textContent=p.kicker;const body=document.getElementById('dialog-body');body.replaceChildren();const title=element('h2',p.title);title.id='dialog-title';body.append(title,element('p',p.subtitle,'dialog-subtitle'));const stats=element('div',undefined,'dialog-highlight');p.stats.forEach(([value,label])=>{const item=element('div');item.append(element('strong',value),element('span',label));stats.append(item);});body.append(stats);p.sections.forEach(([heading,content])=>{const section=element('section',undefined,'dialog-section');section.append(element('h3',heading));if(Array.isArray(content)){const list=element('ul');content.forEach(t=>list.append(element('li',t)));section.append(list);}else section.append(element('p',content));body.append(section);});if(p.comparison){const section=element('section',undefined,'dialog-section');section.append(element('h3',p.comparison.title));const table=element('table',undefined,'project-results-table');const thead=element('thead');const head=element('tr');p.comparison.headers.forEach(label=>{const cell=element('th',label);cell.scope='col';head.append(cell);});thead.append(head);const tbody=element('tbody');p.comparison.rows.forEach(row=>{const line=element('tr');row.forEach((value,index)=>{const cell=element(index===0?'th':'td',value);if(index===0)cell.scope='row';line.append(cell);});tbody.append(line);});table.append(thead,tbody);section.append(table);body.append(section);}body.append(element('p',p.limit,'dialog-limit'));}
 document.querySelectorAll('[data-project]').forEach(b=>b.addEventListener('click',()=>{activeProject=b.dataset.project;renderProject(activeProject);dialog.showModal();document.body.classList.add('modal-open');dialog.scrollTop=0;}));
 function closeDialog(){dialog.close();}
 document.getElementById('close-dialog').addEventListener('click',closeDialog);document.getElementById('dialog-done').addEventListener('click',closeDialog);
@@ -822,3 +1002,6 @@ function drawArt(){
 canvas.addEventListener('pointermove',e=>{if(reducedMotion.matches||e.pointerType==='touch')return;artPointer=(e.clientX-canvas.getBoundingClientRect().left)/canvas.clientWidth-.5;drawArt();});
 canvas.addEventListener('pointerleave',()=>{artPointer=0;drawArt();});
 let savedLanguage='fr';try{savedLanguage=localStorage.getItem('mj-language')||'fr';}catch{}applyLanguage(savedLanguage==='en'?'en':'fr');
+
+function openProjectFromHash(){if(location.hash==='#projet-esn'&&!dialog.open){activeProject='esn';renderProject(activeProject);dialog.showModal();document.body.classList.add('modal-open');}}
+window.addEventListener('hashchange',openProjectFromHash);openProjectFromHash();

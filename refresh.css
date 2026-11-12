@@ -94,3 +94,25 @@ body{background:#fbfcfe}
 @media print{body{background:white}.competencies{padding:20px 0}.skill-filters,.skill-source,.skill-icon,.skill-current{display:none}.skill-grid{grid-template-columns:repeat(3,1fr);gap:10px}.skill-card{padding:12px;box-shadow:none;break-inside:avoid}.skill-card[hidden]{display:flex}.skill-card h3{font-size:15px}.skill-card>p{font-size:12px}.skill-tools{font-size:10px}.internship-list{display:block}.internship-row{border:0;border-bottom:1px solid var(--line);box-shadow:none;padding:18px 0;gap:12px}.internship-identity,.internship-content{padding:0}.internship-content h4{min-height:0}.project-card,.certificate-list li{box-shadow:none}.project-info{padding:15px}.project-info>p{font-size:13px}.approach h2,.competencies h2,.internships>h2,.journey-heading h2{font-size:30px}.hero h1 em{color:var(--forest);background:none}.timeline-item{background:none;padding:15px}.site-header,.mobile-nav{display:none!important}}
 
 .direction-arrow{display:inline-block;width:1em;height:1em;vertical-align:-.1em;flex-shrink:0}.skill-source .direction-arrow{width:14px;height:14px}.contact-link .direction-arrow{width:16px;height:16px}
+
+/* ESN Bordeaux: project evidence and reported model comparison. */
+.project-card.esn-card{grid-column:1/-1;display:grid;grid-template-columns:1.05fr 1fr}
+.project-card.esn-card[hidden]{display:none}
+.esn-card .project-visual{height:100%;min-height:360px;border-bottom:0;border-right:1px solid #dce3ef;background:#eef3fb}
+.esn-card .project-visual svg.esn-summary-figure{display:block;width:100%;height:100%;object-fit:contain}
+.esn-card .project-info{padding:32px;justify-content:center}
+.esn-card .project-info h3{font-size:31px;line-height:1.2}
+.esn-card .project-info>p{flex:initial}
+.esn-card .project-info .esn-period{font-size:11px;font-weight:600;color:var(--blue);letter-spacing:.4px;line-height:1.6;margin:0 0 23px}
+.esn-card .project-bottom{flex-direction:column;align-items:flex-start;gap:22px}
+.esn-visual .visual-meta{font-size:9px;color:var(--blue)}
+.esn-visual .visual-open{background:#fff;color:var(--forest);border-color:#cbd6ea}
+.project-results-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px;color:#535b72;line-height:1.5}
+.project-results-table th,.project-results-table td{padding:12px 9px;border-bottom:1px solid #dce3ed;text-align:left}
+.project-results-table thead{background:#eef3fa;color:var(--forest)}
+.project-results-table th{font-weight:600}
+.project-results-table tbody th{font-weight:400}
+.project-results-table th:not(:first-child),.project-results-table td{text-align:right}
+@media(max-width:1000px){.project-card.esn-card{grid-template-columns:1fr}.esn-card .project-visual{height:auto;min-height:0;aspect-ratio:680/450;border-right:0;border-bottom:1px solid #dce3ef}.esn-card .project-bottom{flex-direction:row;align-items:center;justify-content:space-between}}
+@media(max-width:760px){.filters{flex-wrap:wrap;gap:5px}.filter{font-size:12px;padding:9px 11px}.esn-card .project-info{padding:24px}.esn-card .project-info h3{font-size:27px}.esn-card .project-bottom{flex-direction:column;align-items:flex-start}.esn-visual .visual-meta{top:13px;left:17px;right:17px;font-size:7px}.esn-visual .visual-open{right:10px;bottom:9px;width:26px;height:26px;font-size:15px}.project-results-table{font-size:12px}.project-results-table th,.project-results-table td{padding:10px 6px}}
+@media print{.project-card.esn-card{display:block;grid-column:1/-1}.esn-card .project-visual{display:none}.esn-card .project-info{padding:15px}.esn-card .project-info h3{font-size:24px}}
