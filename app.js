@@ -2,6 +2,11 @@
 let language = 'fr';
 const translations = {
   "fr": {
+    "basketKicker": "PROJET PERSONNEL · 2026",
+    "basketTitle": "Détection et suivi de joueurs de basket",
+    "basketIntro": "Développement d’un pipeline de vision par ordinateur pour suivre les joueurs de basket : YOLO11, filtre de Kalman, ByteTrack et compensation du mouvement de caméra. Évaluation sur SportsMOT et TrackID3x3.",
+    "basketSim": "DÉTECTIONS SIMULÉES · SPORTSMOT VAL",
+    "basketScheme": "SCHÉMA DE SUIVI",
     "skip": "Aller au contenu",
     "navProjects": "Projets",
     "navApproach": "Domaines",
@@ -20,9 +25,9 @@ const translations = {
     "strip2": "ANALYSE DE DONNÉES",
     "strip3": "SYSTÈMES EMBARQUÉS",
     "projectsEyebrow": "04 / PROJETS",
-    "projectsAside": "Projets académiques et associatifs.",
+    "projectsAside": "Projets personnels, académiques et associatifs.",
     "projectsTitle": "Mes projets",
-    "filterAll": "Tous <span>03</span>",
+    "filterAll": "Tous <span>04</span>",
     "filterVision": "Image & IA",
     "filterSystems": "Systèmes",
     "acquisitionLabel": "ACQUISITION EMBARQUÉE",
@@ -194,6 +199,11 @@ const translations = {
     "esnChartNote": "TEST : 165 ÉVÉNEMENTS · SOURCE : BILAN DU PROJET"
   },
   "en": {
+    "basketKicker": "PERSONAL PROJECT · 2026",
+    "basketTitle": "Basketball player detection and tracking",
+    "basketIntro": "Developing a computer vision pipeline to track basketball players: YOLO11, Kalman filtering, ByteTrack and camera motion compensation. Evaluation on SportsMOT and TrackID3x3.",
+    "basketSim": "SIMULATED DETECTIONS · SPORTSMOT VAL",
+    "basketScheme": "TRACKING SCHEMATIC",
     "skip": "Skip to content",
     "navProjects": "Projects",
     "navApproach": "Interests",
@@ -212,9 +222,9 @@ const translations = {
     "strip2": "DATA ANALYSIS",
     "strip3": "EMBEDDED SYSTEMS",
     "projectsEyebrow": "04 / PROJECTS",
-    "projectsAside": "Academic and association projects.",
+    "projectsAside": "Personal, academic and association projects.",
     "projectsTitle": "My projects",
-    "filterAll": "All <span>03</span>",
+    "filterAll": "All <span>04</span>",
     "filterVision": "Image & AI",
     "filterSystems": "Systems",
     "acquisitionLabel": "EMBEDDED DATA ACQUISITION",
@@ -387,6 +397,172 @@ const translations = {
   }
 };
 const cases = {
+  "basket": {
+    "fr": {
+      "kicker": "BASKET_CV · PROJET PERSONNEL · EN COURS · 2026",
+      "title": "Détection et suivi de joueurs de basket",
+      "subtitle": "Conception et évaluation progressive d’un système de suivi multi-objets pour l’analyse de vidéos de matchs de basket.",
+      "stats": [
+        [
+          "88,6 %",
+          "MOTA · détections simulées"
+        ],
+        [
+          "66,1 %",
+          "IDF1 · détections simulées"
+        ],
+        [
+          "−25 %",
+          "Changements d’identité avec CMC"
+        ]
+      ],
+      "sections": [
+        [
+          "Objectif",
+          "Détecter et suivre les joueurs dans le temps, puis reconnaître les équipes et les numéros de maillot, et projeter les positions sur le terrain pour analyser les trajectoires."
+        ],
+        [
+          "Développement et méthodes",
+          [
+            "J’ai implémenté un tracker combinant un filtre de Kalman à vitesse constante, une association hongroise basée sur l’IoU et une seconde passe ByteTrack pour les détections de faible confiance.",
+            "J’ai développé la compensation du mouvement de caméra à partir de points Shi-Tomasi, du flot optique Lucas-Kanade et d’une homographie estimée par RANSAC, avec transformation de l’état et de la covariance de Kalman.",
+            "J’ai évalué séparément le tracker sur TrackID3x3 (42 vidéos en caméra fixe) et SportsMOT (30 séquences en caméra mobile), avec des détections simulées à partir des annotations.",
+            "J’ai préparé 5 000 images au format YOLO et un notebook Kaggle pour le fine-tuning de YOLO11s, avec séparation des ensembles par vidéo."
+          ]
+        ],
+        [
+          "Premiers résultats du détecteur",
+          "Sur un essai réduit (400 images d’entraînement, 6 époques, 75 images de test), l’AP50 passe de 78,4 % pour YOLO pré-entraîné sur COCO à 95,6 % après fine-tuning. Ce résultat est indicatif, pas celui de l’entraînement complet."
+        ],
+        [
+          "Prochaines étapes",
+          [
+            "Entraîner le détecteur complet et réévaluer le suivi avec ses détections réelles.",
+            "Intégrer les caractéristiques d’apparence pour réduire les changements d’identité et identifier les équipes.",
+            "Reconnaître les numéros de maillot et réaliser la projection sur le terrain par homographie."
+          ]
+        ]
+      ],
+      "comparison": {
+        "title": "Suivi sur SportsMOT validation — détections simulées",
+        "headers": [
+          "Configuration",
+          "MOTA",
+          "IDF1",
+          "IDsw"
+        ],
+        "rows": [
+          [
+            "Sans modèle de mouvement",
+            "70,8 %",
+            "36,3 %",
+            "1 501"
+          ],
+          [
+            "SORT",
+            "73,4 %",
+            "51,9 %",
+            "608"
+          ],
+          [
+            "ByteTrack",
+            "88,2 %",
+            "61,6 %",
+            "536"
+          ],
+          [
+            "ByteTrack + CMC",
+            "88,6 %",
+            "66,1 %",
+            "403"
+          ]
+        ]
+      },
+      "limit": "État au 1er décembre 2026 : le tracker et la compensation de caméra sont évalués avec des détections simulées. Le détecteur complet, son intégration, la reconnaissance des équipes et des maillots ainsi que la projection terrain restent à réaliser. Illustration schématique, non issue d’une vidéo réelle."
+    },
+    "en": {
+      "kicker": "BASKET_CV · PERSONAL PROJECT · IN PROGRESS · 2026",
+      "title": "Basketball player detection and tracking",
+      "subtitle": "Design and step-by-step evaluation of a multi-object tracking system for basketball match video analysis.",
+      "stats": [
+        [
+          "88.6%",
+          "MOTA · simulated detections"
+        ],
+        [
+          "66.1%",
+          "IDF1 · simulated detections"
+        ],
+        [
+          "−25%",
+          "Identity switches with CMC"
+        ]
+      ],
+      "sections": [
+        [
+          "Objective",
+          "Detect and track players over time, then identify teams and jersey numbers and project their positions onto the court to analyse trajectories."
+        ],
+        [
+          "Development and methods",
+          [
+            "I implemented a tracker combining a constant-velocity Kalman filter, IoU-based Hungarian assignment and a ByteTrack second pass for low-confidence detections.",
+            "I developed camera motion compensation using Shi-Tomasi features, Lucas-Kanade optical flow and RANSAC homography estimation, transforming the Kalman state and covariance.",
+            "I evaluated the tracker separately on TrackID3x3 (42 fixed-camera videos) and SportsMOT (30 moving-camera sequences), using detections simulated from annotations.",
+            "I prepared 5,000 images in YOLO format and a Kaggle notebook for YOLO11s fine-tuning, with video-level dataset splits."
+          ]
+        ],
+        [
+          "Initial detector results",
+          "In a small-scale trial (400 training images, 6 epochs, 75 test images), AP50 increased from 78.4% for COCO-pretrained YOLO to 95.6% after fine-tuning. This is a preliminary result, not a full-training benchmark."
+        ],
+        [
+          "Next steps",
+          [
+            "Train the full detector and re-evaluate tracking using actual detections.",
+            "Integrate appearance features to reduce identity switches and identify teams.",
+            "Recognise jersey numbers and project player positions onto the court using homography."
+          ]
+        ]
+      ],
+      "comparison": {
+        "title": "Tracking on SportsMOT validation — simulated detections",
+        "headers": [
+          "Configuration",
+          "MOTA",
+          "IDF1",
+          "IDsw"
+        ],
+        "rows": [
+          [
+            "No motion model",
+            "70.8%",
+            "36.3%",
+            "1,501"
+          ],
+          [
+            "SORT",
+            "73.4%",
+            "51.9%",
+            "608"
+          ],
+          [
+            "ByteTrack",
+            "88.2%",
+            "61.6%",
+            "536"
+          ],
+          [
+            "ByteTrack + CMC",
+            "88.6%",
+            "66.1%",
+            "403"
+          ]
+        ]
+      },
+      "limit": "Status as of 1 December 2026: tracking and camera motion compensation have been evaluated using simulated detections. Full detector training and integration, team and jersey recognition, and court projection remain to be completed. Schematic illustration, not actual match footage."
+    }
+  },
   "novespace": {
     "fr": {
       "kicker": "NOVESPACE · STAGE INGÉNIEUR · JUIN-SEPT. 2026",
